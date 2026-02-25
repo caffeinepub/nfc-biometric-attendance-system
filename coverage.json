@@ -1,0 +1,52 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-25T10:41:35.354Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 1,
+    "implemented": 1,
+    "items": [
+      {
+        "id": "REQ-13",
+        "summary": "Find every occurrence of the text 'Hostel Attendance System' across all frontend files — including page headings, hero sections, login page titles, navigation elements, meta tags, tooltips, modal titles, card labels, and any other UI elements — and replace it with 'Biometric Authentication'.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/index.html",
+          "frontend/src/components/Layout.tsx",
+          "frontend/src/components/Navigation.tsx",
+          "frontend/src/pages/LoginPage.tsx",
+          "frontend/src/pages/AdminDashboard.tsx",
+          "frontend/src/pages/HardwareSimulationPage.tsx",
+          "frontend/src/pages/StudentAttendanceHistoryPage.tsx",
+          "frontend/src/pages/StudentProfilePage.tsx",
+          "frontend/src/pages/UserManagementPage.tsx",
+          "frontend/src/components/ProfileSetupModal.tsx",
+          "frontend/src/components/AttendanceTable.tsx",
+          "frontend/src/components/SimulatorPanel.tsx",
+          "frontend/src/components/StatsCard.tsx",
+          "frontend/src/components/CodeSnippet.tsx",
+          "frontend/src/App.tsx",
+          "frontend/src/index.css"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/LoginPage.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/pages/LoginPage.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

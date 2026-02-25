@@ -1,0 +1,101 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Replace 'Hostel Attendance System' with 'Biometric Authentication'",
+  "requirements": [
+    {
+      "id": "REQ-13",
+      "summary": "Replace all occurrences of 'Hostel Attendance System' with 'Biometric Authentication' across the entire frontend codebase",
+      "acceptanceCriteria": [
+        "No occurrence of the string 'Hostel Attendance System' remains in any frontend file.",
+        "All locations that previously displayed 'Hostel Attendance System' now display 'Biometric Authentication'.",
+        "The LoginPage hero/title shows 'Biometric Authentication' instead of 'Hostel Attendance System'.",
+        "The Navigation bar and Layout components show 'Biometric Authentication' wherever 'Hostel Attendance System' appeared.",
+        "The HTML <title> tag in index.html is updated if it contained 'Hostel Attendance System'.",
+        "No other existing text content or functionality is changed."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Search for 'Hostel Attendance System' in the HTML title tag, meta tags, and any other text content, and replace with 'Biometric Authentication'. If the string is not found, no changes are needed."
+        },
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "modify",
+          "description": "Search for 'Hostel Attendance System' in the Layout component including footer text, headers, tooltips, and any other UI elements, and replace with 'Biometric Authentication'. If the string is not found, no changes are needed."
+        },
+        {
+          "path": "frontend/src/components/Navigation.tsx",
+          "operation": "modify",
+          "description": "Search for 'Hostel Attendance System' in the Navigation component including logo text, navigation labels, tooltips, aria-labels, and any other UI elements, and replace with 'Biometric Authentication'. If the string is not found, no changes are needed."
+        },
+        {
+          "path": "frontend/src/pages/LoginPage.tsx",
+          "operation": "modify",
+          "description": "Search for 'Hostel Attendance System' in the LoginPage component including hero section titles, headings, descriptions, button labels, and any other UI elements, and replace with 'Biometric Authentication'. If the string is not found, no changes are needed."
+        },
+        {
+          "path": "frontend/src/pages/AdminDashboard.tsx",
+          "operation": "modify",
+          "description": "Search for 'Hostel Attendance System' in the AdminDashboard page including page titles, headings, card labels, tooltips, and any other UI elements, and replace with 'Biometric Authentication'. If the string is not found, no changes are needed."
+        },
+        {
+          "path": "frontend/src/pages/HardwareSimulationPage.tsx",
+          "operation": "modify",
+          "description": "Search for 'Hostel Attendance System' in the HardwareSimulationPage including page titles, headings, descriptions, code comments, and any other UI elements, and replace with 'Biometric Authentication'. If the string is not found, no changes are needed."
+        },
+        {
+          "path": "frontend/src/pages/StudentAttendanceHistoryPage.tsx",
+          "operation": "modify",
+          "description": "Search for 'Hostel Attendance System' in the StudentAttendanceHistoryPage including page titles, headings, table headers, and any other UI elements, and replace with 'Biometric Authentication'. If the string is not found, no changes are needed."
+        },
+        {
+          "path": "frontend/src/pages/StudentProfilePage.tsx",
+          "operation": "modify",
+          "description": "Search for 'Hostel Attendance System' in the StudentProfilePage including page titles, headings, profile labels, and any other UI elements, and replace with 'Biometric Authentication'. If the string is not found, no changes are needed."
+        },
+        {
+          "path": "frontend/src/pages/UserManagementPage.tsx",
+          "operation": "modify",
+          "description": "Search for 'Hostel Attendance System' in the UserManagementPage including page titles, headings, modal titles, form labels, and any other UI elements, and replace with 'Biometric Authentication'. If the string is not found, no changes are needed."
+        },
+        {
+          "path": "frontend/src/components/ProfileSetupModal.tsx",
+          "operation": "modify",
+          "description": "Search for 'Hostel Attendance System' in the ProfileSetupModal component including modal titles, descriptions, form labels, and any other UI elements, and replace with 'Biometric Authentication'. If the string is not found, no changes are needed."
+        },
+        {
+          "path": "frontend/src/components/AttendanceTable.tsx",
+          "operation": "modify",
+          "description": "Search for 'Hostel Attendance System' in the AttendanceTable component including table headers, labels, tooltips, and any other UI elements, and replace with 'Biometric Authentication'. If the string is not found, no changes are needed."
+        },
+        {
+          "path": "frontend/src/components/SimulatorPanel.tsx",
+          "operation": "modify",
+          "description": "Search for 'Hostel Attendance System' in the SimulatorPanel component including panel titles, labels, descriptions, and any other UI elements, and replace with 'Biometric Authentication'. If the string is not found, no changes are needed."
+        },
+        {
+          "path": "frontend/src/components/StatsCard.tsx",
+          "operation": "modify",
+          "description": "Search for 'Hostel Attendance System' in the StatsCard component including card titles, descriptions, and any other UI elements, and replace with 'Biometric Authentication'. If the string is not found, no changes are needed."
+        },
+        {
+          "path": "frontend/src/components/CodeSnippet.tsx",
+          "operation": "modify",
+          "description": "Search for 'Hostel Attendance System' in the CodeSnippet component including any displayed code comments or strings, and replace with 'Biometric Authentication'. If the string is not found, no changes are needed."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Search for 'Hostel Attendance System' in the App component including any comments, route titles, or metadata, and replace with 'Biometric Authentication'. If the string is not found, no changes are needed."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Search for 'Hostel Attendance System' in CSS comments, content properties, or any other text content, and replace with 'Biometric Authentication'. If the string is not found, no changes are needed."
+        }
+      ]
+    }
+  ]
+}

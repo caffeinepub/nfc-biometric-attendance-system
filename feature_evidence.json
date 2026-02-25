@@ -1,0 +1,25 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-find-every-occurrence-of-the-text-hostel-attendance-system-across-all-frontend-files-including-page-headings-hero-sections-login-page-titles-navigation-elements-meta-tags-tooltips-modal-titles-card-labels-and-any-other-ui-elements-and-replace-it-with-biometric-authentication",
+      "featureTitle": "Find every occurrence of the text 'Hostel Attendance System' across all frontend files — including page headings, hero sections, login page titles, navigation elements, meta tags, tooltips, modal titles, card labels, and any other UI elements — and replace it with 'Biometric Authentication'.",
+      "files": [
+        "frontend/src/pages/LoginPage.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-13"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

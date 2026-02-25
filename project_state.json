@@ -1,0 +1,197 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 11,
+  "summary": "Full-stack NFC-based Biometric Attendance System for a Hostel Mess. React Native (Expo, TypeScript, React Navigation Native Stack, Axios) mobile frontend and Node.js/Express/MongoDB backend with JWT auth, role-based access (Admin/Staff/Student), MVC architecture. Features admin dashboard, student attendance history, NFC and biometric scan endpoints, hardware simulation (ESP32), and production-ready project structure.",
+  "architectural_notes": [
+    "Mobile: React Native + Expo + TypeScript; navigation via React Navigation Native Stack only (no Expo Router)",
+    "Backend: Node.js + Express + MongoDB/Mongoose, MVC pattern, JWT-based auth, RBAC with Admin/Staff/Student roles",
+    "Attendance scan endpoints are unauthenticated hardware-facing routes (NFC/biometric device POSTs); all other routes are JWT-protected",
+    "Duplicate attendance prevention: check existing record for same userId and date before inserting"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-build-the-react-typescript-frontend-as-a-single-page-application-with-a-clean-professional-ui-styled-with-tailwind-css-implement-the-following-screens-views-using-react-router-or-conditional-rendering-1-login-screen-2-admin-dashboard-with-stats-cards-and-filterable-attendance-table-3-user-management-screen-for-admin-to-register-new-students-staff-4-student-profile-screen-5-student-attendance-history-screen-with-percentage-display-use-react-query-for-all-data-fetching-and-caching-against-the-icp-backend-canister",
+      "title": "Build the React TypeScript frontend as a single-page application with a clean, professional UI styled with Tailwind CSS. Implement the following screens/views using React Router or conditional rendering: (1) Login screen; (2) Admin Dashboard with stats cards and filterable attendance table; (3) User Management screen for admin to register new students/staff; (4) Student Profile screen; (5) Student Attendance History screen with percentage display. Use React Query for all data fetching and caching against the ICP backend canister.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-cohesive-modern-visual-theme-across-the-entire-frontend-use-a-dark-navy-slate-primary-palette-with-teal-cyan-accent-colors-clean-sans-serif-typography-inter-or-similar-card-based-layout-with-subtle-shadows-and-rounded-corners-and-professional-data-table-styling-with-alternating-row-colors-the-design-should-feel-like-an-enterprise-smart-campus-management-system",
+      "title": "Apply a cohesive, modern visual theme across the entire frontend: use a dark navy/slate primary palette with teal/cyan accent colors, clean sans-serif typography (Inter or similar), card-based layout with subtle shadows and rounded corners, and professional data-table styling with alternating row colors. The design should feel like an enterprise smart-campus management system.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-include-a-dedicated-hardware-integration-simulation-section-in-the-frontend-visible-to-admins-this-section-should-1-display-a-read-only-esp32-arduino-code-snippet-showing-how-an-nfc-reader-sends-an-http-post-request-with-a-json-body-containing-nfccardid-to-the-attendance-endpoint-2-display-a-read-only-biometric-sensor-simulation-code-snippet-showing-how-biometricid-is-sent-via-http-post-3-provide-an-interactive-simulator-panel-where-an-admin-can-manually-enter-an-nfccardid-or-biometricid-and-trigger-the-corresponding-backend-scan-function-to-simulate-hardware-input-displaying-the-structured-json-response",
+      "title": "Include a dedicated 'Hardware Integration Simulation' section in the frontend (visible to admins). This section should: (1) display a read-only ESP32 Arduino code snippet showing how an NFC reader sends an HTTP POST request with a JSON body containing nfcCardId to the attendance endpoint; (2) display a read-only biometric sensor simulation code snippet showing how biometricId is sent via HTTP POST; (3) provide an interactive simulator panel where an admin can manually enter an nfcCardId or biometricId and trigger the corresponding backend scan function to simulate hardware input, displaying the structured JSON response.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-every-occurrence-of-the-text-messattend-with-hostel-mess-management-across-all-frontend-files-including-the-navigation-bar-logo-brand-text-the-login-page-hero-title-the-html-title-tag-in-index-html-the-layout-footer-branding-and-any-other-component-or-page-where-the-name-appears",
+      "title": "Replace every occurrence of the text 'MessAttend' with 'Hostel Mess Management' across all frontend files, including the Navigation bar logo/brand text, the Login page hero/title, the HTML <title> tag in index.html, the Layout footer branding, and any other component or page where the name appears.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-find-every-occurrence-of-the-text-about-messattend-across-all-frontend-files-including-navigation-menus-page-headings-modal-titles-tooltips-and-any-other-ui-elements-and-replace-it-with-about-mess-attendance",
+      "title": "Find every occurrence of the text 'About MessAttend' across all frontend files (including navigation menus, page headings, modal titles, tooltips, and any other UI elements) and replace it with 'About Mess Attendance'.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-a-custom-logo-image-for-hostel-mess-management-and-place-it-in-frontend-public-assets-generated-the-logo-should-be-rendered-as-a-centered-element-in-the-navigation-bar-replacing-or-accompanying-the-existing-text-brand-logo-ensure-the-logo-is-horizontally-centered-in-all-contexts-where-it-appears-navbar-login-page-hero-etc",
+      "title": "Generate a custom logo image for 'Hostel Mess Management' and place it in frontend/public/assets/generated. The logo should be rendered as a centered element in the Navigation bar, replacing or accompanying the existing text brand/logo. Ensure the logo is horizontally centered in all contexts where it appears (navbar, login page hero, etc.).",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-find-every-occurrence-of-the-text-hostel-attendance-system-across-all-frontend-files-including-page-headings-hero-sections-login-page-titles-navigation-elements-meta-tags-tooltips-modal-titles-card-labels-and-any-other-ui-elements-and-replace-it-with-biometric-authentication",
+      "title": "Find every occurrence of the text 'Hostel Attendance System' across all frontend files — including page headings, hero sections, login page titles, navigation elements, meta tags, tooltips, modal titles, card labels, and any other UI elements — and replace it with 'Biometric Authentication'.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "React Native Expo mobile app with TypeScript, React Navigation (Native Stack), Axios, and scalable /src folder structure",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Node.js/Express backend with MongoDB/Mongoose, JWT auth, MVC architecture, RBAC (Admin/Staff/Student), dotenv, CORS, error handling middleware",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "User model (name, email, hashed password, role, nfcCardId, biometricId, createdAt) and Attendance model (userId, date, checkInTime, method, status, createdAt)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "JWT login, admin user registration for students/staff, protected routes, role-based authorization middleware",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Admin dashboard: total students, today's attendance count, absent count, full attendance records with date and method filters",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Student features: view profile, attendance history, attendance percentage calculation",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "POST /api/attendance/nfc-scan and POST /api/attendance/biometric-scan endpoints with duplicate prevention, checkInTime, method tracking, and structured JSON responses",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Hardware integration simulation: ESP32 NFC reader code snippet sending HTTP POST with nfcCardId, and biometric sensor simulation code sending biometricId",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Setup instructions, sample .env file, API testing examples, and deployment-ready configuration",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Implement a Motoko backend actor with two data models: (1) User — fields: id (Principal/generated), name (Text), email (Text, unique), passwordHash (Text), role (variant: #admin | #staff | #student), nfcCardId (Text, unique), biometricId (Text, unique), createdAt (Int/nanoseconds); (2) AttendanceRecord — fields: id (generated), userId (Text reference to User), date (Text, ISO date string YYYY-MM-DD), checkInTime (Int/nanoseconds), method (variant: #nfc | #biometric), status (variant: #present | #absent), createdAt (Int/nanoseconds). Store both in stable HashMap/TrieMap collections.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Implement JWT-equivalent session authentication in the backend: (1) login(email, password) returns a signed session token (use a simple HMAC-style token stored in a stable session map); (2) passwords are stored as hashed values (SHA-256 or similar available in Motoko base library); (3) all mutating endpoints verify the session token and the caller's role before executing; (4) adminRegisterUser(token, userData) allows only admin-role callers to create new student or staff accounts.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Implement NFC and biometric attendance scan endpoints in the backend: (1) markAttendanceByNfc(nfcCardId: Text) — looks up user by nfcCardId, checks if attendance already recorded today (same YYYY-MM-DD date), prevents duplicate entry, saves AttendanceRecord with method=#nfc, status=#present, checkInTime=now, returns structured result; (2) markAttendanceByBiometric(biometricId: Text) — same logic with method=#biometric. Both return a structured response: { success: Bool, message: Text, record: ?AttendanceRecord }.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Implement admin query endpoints in the backend: (1) getAdminStats(token) — returns { totalStudents: Nat, todayPresent: Nat, todayAbsent: Nat }; (2) getAttendanceRecords(token, dateFilter: ?Text, methodFilter: ?Text) — returns filtered list of attendance records joined with user name and email; only accessible by admin or staff role.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Implement student self-service endpoints in the backend: (1) getMyProfile(token) — returns the authenticated student's user record (excluding passwordHash); (2) getMyAttendance(token) — returns the student's full attendance history sorted by date descending; (3) getMyAttendancePercentage(token) — returns { totalDays: Nat, presentDays: Nat, percentage: Float } calculated from all records.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-18",
+      "summary": "Seed the backend with initial demo data on first deployment: create one admin account (email: admin@hostel.com, password: Admin@123), two staff accounts, and five student accounts each with unique nfcCardId and biometricId values. Also generate sample attendance records spanning the past 30 days for the student accounts.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-19",
+      "summary": "Change app name/title from 'MessAttend' to 'Hostle Mess Management' throughout the app",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-20",
+      "summary": "Center-align the 'Hostel Mess Management' logo in the UI",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-21",
+      "summary": "Replace the text 'Hostel Attendance System' with 'Biometric Authentication' across all frontend files and UI elements",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "NFC Biometric Attendance System",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

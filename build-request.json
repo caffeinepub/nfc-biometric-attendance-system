@@ -1,0 +1,44 @@
+{
+  "kind": "build_request",
+  "title": "Replace 'Hostel Attendance System' with 'Biometric Authentication'",
+  "projectName": "Biometric Authentication",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-13",
+      "text": "Find every occurrence of the text 'Hostel Attendance System' across all frontend files — including page headings, hero sections, login page titles, navigation elements, meta tags, tooltips, modal titles, card labels, and any other UI elements — and replace it with 'Biometric Authentication'.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "\"Hostel Attendance System\" change into a \"biomatric authentication\""
+        ]
+      },
+      "acceptanceCriteria": [
+        "No occurrence of the string 'Hostel Attendance System' remains in any frontend file.",
+        "All locations that previously displayed 'Hostel Attendance System' now display 'Biometric Authentication'.",
+        "The LoginPage hero/title shows 'Biometric Authentication' instead of 'Hostel Attendance System'.",
+        "The Navigation bar and Layout components show 'Biometric Authentication' wherever 'Hostel Attendance System' appeared.",
+        "The HTML <title> tag in index.html is updated if it contained 'Hostel Attendance System'.",
+        "No other existing text content or functionality is changed."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify files listed in frontend.immutablePaths.",
+    "Only replace the exact string 'Hostel Attendance System'; do not alter 'Hostel Mess Management' or any other branding strings.",
+    "Do not change any backend logic or data models."
+  ],
+  "nonGoals": [
+    "Changing any other branding text not matching 'Hostel Attendance System'.",
+    "Modifying backend Motoko code.",
+    "Altering the visual theme, colors, or layout.",
+    "Updating the logo image."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

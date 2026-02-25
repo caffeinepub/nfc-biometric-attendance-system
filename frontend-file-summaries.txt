@@ -1,0 +1,8 @@
+{
+  "frontend/src/index.css": "Global stylesheet defining OKLCH color tokens for light/dark modes, Inter/JetBrains Mono fonts, and component utility classes. Fixes the `nav-link` class by replacing the invalid `@apply text-sidebar-foreground/70` with direct CSS `color` properties using `oklch()` values to avoid Tailwind opacity-modifier incompatibility in `@apply` directives.",
+  "frontend/index.html": "HTML entry point with the browser tab title updated to \"Hostel Mess Management\".",
+  "frontend/src/components/Navigation.tsx": "Top navigation bar that now displays the centered `hostel-mess-logo.dim_320x80.png` banner logo (with a text fallback) instead of the previous icon+text combo, while retaining all nav links, user dropdown, and mobile menu functionality.",
+  "frontend/src/components/Layout.tsx": "App layout wrapper with Navigation, main content outlet, footer, and profile setup modal; footer branding updated from \"MessAttend\" to \"Hostel Mess Management\".",
+  "frontend/src/pages/LoginPage.tsx": "Login page with the hostel-mess-logo banner centered in both the desktop hero panel and the mobile header section; the fallback subtitle text has been updated from \"Hostel Attendance System\" to \"Biometric Authentication\" in both locations, while all other sign-in card and feature list content remains intact.",
+  "frontend/src/pages/StudentProfilePage.tsx": "Student profile page showing user info, role, principal ID, attendance stats overview, and an \"About Mess Attendance\" section with feature badges. The card title has been updated from \"About MessAttend\" to \"About Mess Attendance\"."
+}
